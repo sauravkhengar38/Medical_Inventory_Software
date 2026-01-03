@@ -1,0 +1,26 @@
+Medicine_Name,Category,Batch_No,Stock_Quantity,Monthly_Sales,Expiry_Date,Purchase_Date,Supplier
+Atorvastatin,Gastro,ATO-3028,333,57,2026-10-06,2025-04-30,Pfizer Inc.
+Paracetamol,Antihistamine,PAR-1696,173,141,2026-06-16,2024-12-11,Sun Pharma
+Atorvastatin,Analgesic,ATO-7955,467,21,2027-05-31,2025-04-24,Sun Pharma
+Cough Syrup,Cardiac,COU-3875,217,158,2028-01-05,2025-08-02,Cipla Ltd.
+Aspirin,Analgesic,ASP-8028,454,163,2026-05-07,2024-07-11,Pfizer Inc.
+Cetirizine,Analgesic,CET-8808,316,136,2025-12-25,2025-06-24,Sun Pharma
+Pantoprazole,Supplement,PAN-8731,42,188,2027-02-18,2025-04-25,Pfizer Inc.
+Metformin,Cardiac,MET-3112,129,152,2026-02-01,2024-01-07,Lupin Ltd.
+Paracetamol,Gastro,PAR-3249,10,178,2026-07-02,2025-09-28,Cipla Ltd.
+Paracetamol,Antihistamine,PAR-1313,151,122,2025-12-13,2024-01-30,Dr. Reddy's
+Atorvastatin,Gastro,ATO-3383,369,186,2026-04-05,2025-04-20,Pfizer Inc.
+Metformin,Antibiotic,MET-1481,189,73,2027-01-27,2025-11-03,Sun Pharma
+Aspirin,Antibiotic,ASP-8411,287,120,2026-02-27,2024-08-08,Cipla Ltd.
+Pantoprazole,Analgesic,PAN-5943,157,199,2025-10-03,2024-08-31,Dr. Reddy's
+Metformin,Analgesic,MET-9980,385,18,2026-04-08,2024-04-28,Sun Pharma
+Ibuprofen,Supplement,IBU-4706,265,81,2024-12-20,2024-01-19,Lupin Ltd.
+Pantoprazole,Antihistamine,PAN-6321,321,27,2027-09-14,2025-10-19,Cipla Ltd.
+Vitamin C,Analgesic,VIT-4816,241,128,2025-06-26,2024-09-29,Abbott India
+Metformin,Cardiac,MET-2270,350,12,2025-10-21,2024-08-25,Cipla Ltd.
+Pantoprazole,Gastro,PAN-9420,235,186,2025-11-02,2024-05-07,Pfizer Inc.
+Cetirizine,Analgesic,CET-7232,325,147,2025-02-18,2024-07-03,Dr. Reddy's
+Aspirin,Cardiac,ASP-6418,275,113,2025-11-27,2024-01-08,Pfizer Inc.
+Aspirin,Antihistamine,ASP-8208,354,200,2025-09-24,2024-08-29,Dr. Reddy's
+Cough Syrup,Supplement,COU-2116,338,102,2025-12-28,2024-12-13,Pfizer Inc.
+Ibuprofen,Antihistamine,IBU-3657,188,87,2027-05-16,2025-02-18,Abbott India
